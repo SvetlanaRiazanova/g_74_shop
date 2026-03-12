@@ -1,0 +1,48 @@
+2026-03-02T19:06:16.465+01:00  INFO 10512 --- [g_74_shop] [main] de.ait.g_74_shop.G74ShopApplication      : Starting G74ShopApplication using Java 17.0.15 with PID 10512 (C:\IdeaProjects\g_74_shop\target\classes started by Sveta in C:\IdeaProjects\g_74_shop)
+2026-03-02T19:06:16.474+01:00  INFO 10512 --- [g_74_shop] [main] de.ait.g_74_shop.G74ShopApplication      : The following 1 profile is active: "dev"
+2026-03-02T19:06:17.791+01:00  INFO 10512 --- [g_74_shop] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-02T19:06:17.864+01:00  INFO 10512 --- [g_74_shop] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 57 ms. Found 4 JPA repository interfaces.
+2026-03-02T19:06:19.082+01:00  INFO 10512 --- [g_74_shop] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-03-02T19:06:19.105+01:00  INFO 10512 --- [g_74_shop] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-02T19:06:19.105+01:00  INFO 10512 --- [g_74_shop] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-03-02T19:06:19.204+01:00  INFO 10512 --- [g_74_shop] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-02T19:06:19.205+01:00  INFO 10512 --- [g_74_shop] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2676 ms
+2026-03-02T19:06:19.462+01:00  INFO 10512 --- [g_74_shop] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-02T19:06:19.731+01:00  INFO 10512 --- [g_74_shop] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@21a6a494
+2026-03-02T19:06:19.735+01:00  INFO 10512 --- [g_74_shop] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-02T19:06:20.066+01:00  INFO 10512 --- [g_74_shop] [main] liquibase.database                       : Set default schema name to public
+2026-03-02T19:06:20.770+01:00  INFO 10512 --- [g_74_shop] [main] liquibase.changelog                      : Reading from public.databasechangelog
+2026-03-02T19:06:20.977+01:00  INFO 10512 --- [g_74_shop] [main] liquibase.ui                             : Database is up to date, no changesets to execute
+2026-03-02T19:06:20.980+01:00  INFO 10512 --- [g_74_shop] [main] liquibase.changelog                      : Reading from public.databasechangelog
+2026-03-02T19:06:21.004+01:00  INFO 10512 --- [g_74_shop] [main] liquibase.util                           : UPDATE SUMMARY
+2026-03-02T19:06:21.005+01:00  INFO 10512 --- [g_74_shop] [main] liquibase.util                           : Run:                          0
+2026-03-02T19:06:21.005+01:00  INFO 10512 --- [g_74_shop] [main] liquibase.util                           : Previously run:              15
+2026-03-02T19:06:21.005+01:00  INFO 10512 --- [g_74_shop] [main] liquibase.util                           : Filtered out:                 0
+2026-03-02T19:06:21.005+01:00  INFO 10512 --- [g_74_shop] [main] liquibase.util                           : -------------------------------
+2026-03-02T19:06:21.005+01:00  INFO 10512 --- [g_74_shop] [main] liquibase.util                           : Total change sets:           15
+2026-03-02T19:06:21.008+01:00  INFO 10512 --- [g_74_shop] [main] liquibase.util                           : Update summary generated
+2026-03-02T19:06:21.011+01:00  INFO 10512 --- [g_74_shop] [main] liquibase.command                        : Command execution complete
+2026-03-02T19:06:21.844+01:00  INFO 10512 --- [g_74_shop] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-02T19:06:21.956+01:00  INFO 10512 --- [g_74_shop] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.41.Final
+2026-03-02T19:06:22.019+01:00  INFO 10512 --- [g_74_shop] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-02T19:06:22.539+01:00  INFO 10512 --- [g_74_shop] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-02T19:06:22.676+01:00  INFO 10512 --- [g_74_shop] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.1
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-02T19:06:23.629+01:00  INFO 10512 --- [g_74_shop] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-02T19:06:23.634+01:00  INFO 10512 --- [g_74_shop] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-02T19:06:25.413+01:00  WARN 10512 --- [g_74_shop] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-02T19:06:25.827+01:00  INFO 10512 --- [g_74_shop] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userServiceImpl
+2026-03-02T19:06:26.376+01:00  WARN 10512 --- [g_74_shop] [main] o.s.b.a.f.FreeMarkerAutoConfiguration    : Cannot find template location: [classpath:/templates/] (please add some templates, check your FreeMarker configuration, or set spring.freemarker.check-template-location=false)
+2026-03-02T19:06:26.518+01:00  INFO 10512 --- [g_74_shop] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-03-02T19:06:26.532+01:00  INFO 10512 --- [g_74_shop] [main] de.ait.g_74_shop.G74ShopApplication      : Started G74ShopApplication in 10.56 seconds (process running for 12.548)
+2026-03-02T19:06:32.644+01:00  INFO 10512 --- [g_74_shop] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-02T19:06:32.758+01:00  INFO 10512 --- [g_74_shop] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-03-02T19:06:32.767+01:00  INFO 10512 --- [g_74_shop] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-02T19:06:32.770+01:00  INFO 10512 --- [g_74_shop] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-02T19:06:32.795+01:00  INFO 10512 --- [g_74_shop] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

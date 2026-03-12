@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                   https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="add-foreign-keys-to-table-position" author="Andrey Pomelov">
+        <addForeignKeyConstraint baseTableName="position"
+                                 baseColumnNames="cart_id"
+                                 constraintName="fk_position_to_cart"
+                                 referencedTableName="cart"
+                                 referencedColumnNames="id"/>
+
+        <addForeignKeyConstraint baseTableName="position"
+                                 baseColumnNames="product_id"
+                                 constraintName="fk_position_to_product"
+                                 referencedTableName="product"
+                                 referencedColumnNames="id"/>
+
+        <createIndex tableName="position" indexName="idx_position_cart_id">
+            <column name="cart_id"/>
+        </createIndex>
+
+        <createIndex tableName="position" indexName="idx_position_product_id">
+            <column name="product_id"/>
+        </createIndex>
+    </changeSet>
+</databaseChangeLog>

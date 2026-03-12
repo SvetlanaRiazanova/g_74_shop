@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: g_74_shop
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:mem:testdb;MODE=PostgreSQL
+    username: sa
+    password:
+  liquibase:
+    change-log: classpath:/db/changelog/db.changelog-master.xml
+
+  mail:
+    username: ait.andrey.mailer@gmail.com
+    password: ${GMAIL_APP_PASSWORD}
+    host: smtp.gmail.com
+    port: 587
+    properties:
+      mail:
+        debug: false
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+          ssl:
+            protocols: TLSv1.2
+            trust: smtp.gmail.com
+
+logging:
+  file:
+    name: logs/log.log
+  level:
+    root: info
+
+server:
+  host: localhost
+  port: 8080
+
+security:
+  csrf-enabled: false

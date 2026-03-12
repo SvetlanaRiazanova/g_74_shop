@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                   https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="create-table-account" author="Andrey Pomelov">
+
+        <createTable tableName="account">
+
+            <column name="id" autoIncrement="true" type="bigint">
+                <constraints primaryKey="true"/>
+            </column>
+
+            <column name="email" type="varchar(100)">
+                <constraints unique="true" nullable="false"/>
+            </column>
+
+            <column name="password" type="varchar(500)">
+                <constraints unique="false" nullable="false"/>
+            </column>
+
+            <column name="name" type="varchar(100)">
+                <constraints unique="false" nullable="false"/>
+            </column>
+
+            <column name="confirmed" type="boolean" defaultValue="false">
+                <constraints unique="false" nullable="false"/>
+            </column>
+
+            <column name="role" type="varchar(100)">
+                <constraints unique="false" nullable="false"/>
+            </column>
+
+        </createTable>
+
+    </changeSet>
+
+</databaseChangeLog>
